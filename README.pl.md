@@ -4,8 +4,6 @@
 
 <img src="docs/assets/ui/hero-pl.svg" alt="VIRTUAL OFFICE" width="100%">
 
-<img src="docs/assets/video.webp" alt="VIRTUAL OFFICE" width="100%">
-
 <a href="#a-que"><img src="docs/assets/ui/nav-pl-que.svg" alt="CO TO JEST" height="44"></a> <a href="#a-func"><img src="docs/assets/ui/nav-pl-funciones.svg" alt="FUNKCJE" height="44"></a> <a href="#a-marcha"><img src="docs/assets/ui/nav-pl-marcha.svg" alt="START" height="44"></a> <a href="#a-arq"><img src="docs/assets/ui/nav-pl-arq.svg" alt="ARCHITEKTURA" height="44"></a> <a href="#a-tec"><img src="docs/assets/ui/nav-pl-tec.svg" alt="TECHNOLOGIA" height="44"></a> <a href="#a-lic"><img src="docs/assets/ui/nav-pl-lic.svg" alt="LICENCJA" height="44"></a>
 
 <h3>Firma, która sama się ulepsza: biuro 3D z 43 agentami AI, studio marketingu i wideo oraz cykl 24/7.</h3>
@@ -63,6 +61,8 @@
 6. `npm run dev` i otwórz `/oficina`.
 
 Testy: `npm test` · Typy: `npm run typecheck`
+
+<div align="center"><img src="docs/assets/video.webp" alt="VIRTUAL OFFICE" width="100%"></div>
 
 <a id="a-arq"></a>
 

@@ -4,8 +4,6 @@
 
 <img src="docs/assets/ui/hero-zh.svg" alt="VIRTUAL OFFICE" width="100%">
 
-<img src="docs/assets/video.webp" alt="VIRTUAL OFFICE" width="100%">
-
 <a href="#a-que"><img src="docs/assets/ui/nav-zh-que.svg" alt="简介" height="44"></a> <a href="#a-func"><img src="docs/assets/ui/nav-zh-funciones.svg" alt="功能" height="44"></a> <a href="#a-marcha"><img src="docs/assets/ui/nav-zh-marcha.svg" alt="开始使用" height="44"></a> <a href="#a-arq"><img src="docs/assets/ui/nav-zh-arq.svg" alt="架构" height="44"></a> <a href="#a-tec"><img src="docs/assets/ui/nav-zh-tec.svg" alt="技术栈" height="44"></a> <a href="#a-lic"><img src="docs/assets/ui/nav-zh-lic.svg" alt="许可" height="44"></a>
 
 <h3>一家会自我进化的公司：拥有 43 个 AI 代理的 3D 办公室、营销与视频工作室，以及 24/7 循环。</h3>
@@ -63,6 +61,8 @@
 6. 运行 `npm run dev` 并打开 `/oficina`。
 
 测试：`npm test` · 类型检查：`npm run typecheck`
+
+<div align="center"><img src="docs/assets/video.webp" alt="VIRTUAL OFFICE" width="100%"></div>
 
 <a id="a-arq"></a>
 

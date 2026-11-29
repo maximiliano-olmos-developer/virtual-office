@@ -4,6 +4,8 @@
 
 <img src="docs/assets/ui/hero-pt.svg" alt="VIRTUAL OFFICE" width="100%">
 
+<img src="docs/assets/video.webp" alt="VIRTUAL OFFICE" width="100%">
+
 <a href="#a-que"><img src="docs/assets/ui/nav-pt-que.svg" alt="O QUE É" height="44"></a> <a href="#a-func"><img src="docs/assets/ui/nav-pt-funciones.svg" alt="FUNÇÕES" height="44"></a> <a href="#a-marcha"><img src="docs/assets/ui/nav-pt-marcha.svg" alt="ARRANQUE" height="44"></a> <a href="#a-arq"><img src="docs/assets/ui/nav-pt-arq.svg" alt="ARQUITETURA" height="44"></a> <a href="#a-tec"><img src="docs/assets/ui/nav-pt-tec.svg" alt="TECNOLOGIA" height="44"></a> <a href="#a-lic"><img src="docs/assets/ui/nav-pt-lic.svg" alt="LICENÇA" height="44"></a>
 
 <h3>Uma empresa que se melhora sozinha: um escritório 3D com 43 agentes de IA, um estúdio de marketing e vídeo e um ciclo 24/7.</h3>

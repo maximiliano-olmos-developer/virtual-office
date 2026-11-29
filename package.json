@@ -4,7 +4,7 @@
   "private": false,
   "description": "Oficina virtual con 43 agentes de IA (cabras), estudio de marketing y de vídeo. Plantilla en blanco para cualquier proyecto.",
   "author": "Maximiliano Olmos Sanchez",
-  "license": "MIT",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

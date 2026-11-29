@@ -14,3 +14,4 @@ PITCH = {'de': (['Ein Team aus 43 KI-Agenten, ohne jemanden einzustellen?', 'Mar
         ['43 AGENTES', 'ESCRITÓRIO 3D', 'ESTÚDIO DE VÍDEO', 'CÓDIGO ABERTO']),
  'ru': (['Хочешь команду из 43 ИИ-агентов, никого не нанимая?', 'Нужны маркетинг и видео для проекта круглые сутки?', 'Начни бесплатно с virtual-office.'], ['43 АГЕНТА', '3D-ОФИС', 'ВИДЕОСТУДИЯ', 'ОТКРЫТЫЙ КОД']),
  'zh': (['想要一支 43 个 AI 智能体的团队，却不用招人？', '需要为你的项目提供全天候的营销和视频？', '免费开始使用 virtual-office。'], ['43 个智能体', '3D 办公室', '视频工作室', '开源'])}
+THEME = 'matrix'

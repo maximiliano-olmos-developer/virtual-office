@@ -82,6 +82,8 @@ L = {
  h=["✨ What it is", "🧩 What's inside", "⚡ How it works", "🚀 Get started", "🏗️ Architecture", "🛠️ Tech stack", "🎛️ Customise & install", "📜 License & credits"],
  cyc_h="🔁 24/7 cycle", prov_h="🤖 AI providers"),
 }
+from readme_langs_extra import EXTRA
+L.update(EXTRA)
 
 
 def svgs():
